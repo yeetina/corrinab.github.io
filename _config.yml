@@ -1,0 +1,22 @@
+title: Engineering Portfolio
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://corrina.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+
+header_pages:
+  - pages/home.md
+  - pages/projects.md
+  - pages/resume.md
+  - pages/about.md
+  - pages/contact.html
+
+authors:
+  - name: "Corrina Berger"
+    contacts:
+      email: "corrinamberger@gmail.com"
+      github: "yeetina"
+      linkedin: "corrinaberger"
